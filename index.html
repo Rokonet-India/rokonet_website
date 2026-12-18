@@ -48,6 +48,7 @@ input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);
 input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-color:transparent}
 label{font-weight:500;font-size:14px}
 footer{background:var(--navy);color:#cfe3ec;padding:30px 0;font-size:14px}
+footer .legal a{color:#cfe3ec;margin-left:16px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media(max-width:760px){.hero .wrap,.two{grid-template-columns:1fr}.hero img{max-width:200px;order:-1}nav a:not(.btn){display:none}}
 </style>
@@ -110,7 +111,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="y">2026</span> Rokonet India</span><span>rokonetindia.com</span></div></footer>
+<footer><div class="wrap"><span>© <span id="y">2026</span> Rokonet India</span><nav class="legal"><a href="/terms.html">Terms &amp; Conditions</a><a href="/privacy.html">Privacy Policy</a><a href="/disclaimer.html">Disclaimer</a><a href="/delete-account.html">Delete account</a></nav></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 </body>
 </html>
