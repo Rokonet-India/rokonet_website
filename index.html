@@ -43,10 +43,6 @@ h2{font-size:32px;color:var(--navy);text-align:center}
 .two .card{padding:34px}
 .two ul{padding-left:18px;color:var(--muted);margin:14px 0 22px}
 .two li{margin:6px 0}
-form{max-width:560px;margin:0 auto;display:grid;gap:14px}
-input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-color:transparent}
-label{font-weight:500;font-size:14px}
 footer{background:var(--navy);color:#cfe3ec;padding:30px 0;font-size:14px}
 footer .legal a{color:#cfe3ec;margin-left:16px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
@@ -56,7 +52,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <body>
 <header><div class="wrap">
   <a class="brand" href="#"><img src="/logo.png" alt="">Rokonet</a>
-  <nav><a href="#features">Features</a><a href="#apps">Apps</a><a class="btn" href="#contact" style="padding:8px 16px">Contact</a></nav>
+  <nav><a href="#features">Features</a><a href="#apps">Apps</a><a class="btn" href="mailto:support@rokonetindia.com" style="padding:8px 16px">Contact</a></nav>
 </div></header>
 
 <main>
@@ -64,7 +60,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div>
     <h1>One network for <span>doctors</span> and <span>medical representatives</span></h1>
     <p>Rokonet brings appointments, product samples, digital reminders and promotions into a single platform — so doctors save time and MRs build stronger relationships.</p>
-    <div class="cta"><a class="btn" href="#contact">Request a demo</a><a class="btn alt" href="#features">Explore features</a></div>
+    <div class="cta"><a class="btn" href="mailto:support@rokonetindia.com">Request a demo</a><a class="btn alt" href="#features">Explore features</a></div>
   </div>
   <img src="/logo.png" alt="Rokonet logo">
 </div></section>
@@ -88,27 +84,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="two">
     <div class="card"><h3>Rokonet Doctor</h3>
       <ul><li>Manage MR appointments on your terms</li><li>Receive and track samples</li><li>Post requirements and job openings</li><li>Get digital product reminders</li></ul>
-      <a class="btn alt" href="#contact">Get early access</a></div>
+      <a class="btn alt" href="mailto:support@rokonetindia.com">Get early access</a></div>
     <div class="card"><h3>Rokonet MR</h3>
       <ul><li>Book doctor appointments instantly</li><li>Grow your doctor connections</li><li>Share samples and promotions</li><li>Track every interaction</li></ul>
       <a class="btn" href="https://play.google.com/store/apps/details?id=com.rokonet.mr" target="_blank" rel="noopener">Get it on Google Play</a></div>
   </div>
 </div></section>
 
-<section id="contact"><div class="wrap">
-  <h2>Get in touch</h2>
-  <p class="sub">Pharma company, doctor or MR? Tell us a bit about you and we'll reach out.</p>
-  <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company_url">
-    <input type="hidden" name="form-name" value="contact">
-    <p hidden><input name="company_url"></p>
-    <label>Name<input name="name" required maxlength="100"></label>
-    <label>Email<input type="email" name="email" required maxlength="150"></label>
-    <label>Phone<input type="tel" name="phone" pattern="[0-9+\s-]{7,15}" maxlength="15"></label>
-    <label>I am a<select name="role" required><option value="">Select…</option><option>Doctor</option><option>Medical Representative</option><option>Pharma Company</option><option>Other</option></select></label>
-    <label>Message<textarea name="message" rows="4" maxlength="1000"></textarea></label>
-    <button class="btn" type="submit">Send</button>
-  </form>
-</div></section>
 </main>
 
 <footer><div class="wrap"><span>© <span id="y">2026</span> Rokonet India</span><div class="legal"><a href="/terms.html">Terms &amp; Conditions</a><a href="/privacy.html">Privacy Policy</a><a href="/disclaimer.html">Disclaimer</a><a href="/delete-account.html">Delete account</a></div></div></footer>
