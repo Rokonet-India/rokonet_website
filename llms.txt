@@ -1,0 +1,30 @@
+# Rokonet India
+
+> Rokonet is a professional network and workflow platform for the Indian pharmaceutical ecosystem. It connects doctors and medical representatives (MRs) for appointments, requirements, digital reminders, CMEs and promotional activities, tour plans, jobs and news. Stockists and chemists are joining next.
+
+Apps: Rokonet Doctor (https://play.google.com/store/apps/details?id=com.rokonet.doctor), Rokonet MR (https://play.google.com/store/apps/details?id=com.rokonet.mr). Contact: support@rokonetindia.com
+
+## Features
+- [Appointments](https://rokonetindia.com/mr-appointment-booking.html): MRs request visit slots and doctors accept or decline them on their own schedule.
+- [Connections](https://rokonetindia.com/doctor-mr-connections.html): Connect MR to doctor, doctor to doctor and MR to MR to share ideas and opportunities.
+- [Requirements](https://rokonetindia.com/doctor-requirements.html): Doctors post what their clinic needs and the right MRs see it and respond.
+- [Digital reminders](https://rokonetindia.com/digital-product-reminders.html): Rich product reminders that replace brochures, leaflets and visiting cards.
+- [Tour plans](https://rokonetindia.com/mr-tour-planning.html): MRs plan field visits by city and day around confirmed appointments.
+- [Promo activities & CMEs](https://rokonetindia.com/cme-promo-activities.html): Pharma teams publish CMEs, launches and campaigns; doctors discover them and show interest.
+- [Pharma jobs](https://rokonetindia.com/pharma-jobs.html): Doctors, MRs and the Rokonet team post openings for the pharma community.
+- [Pharma news](https://rokonetindia.com/pharma-news.html): Curated industry updates from the Rokonet team, in your feed.
+
+## Audiences
+- [Doctors](https://rokonetindia.com/for-doctors.html)
+- [Medical representatives](https://rokonetindia.com/for-medical-representatives.html)
+- [Pharma companies](https://rokonetindia.com/for-pharma-companies.html)
+- [Stockists (coming soon)](https://rokonetindia.com/stockists.html)
+- [Chemists (coming soon)](https://rokonetindia.com/chemists.html)
+
+## Company
+- [About](https://rokonetindia.com/about.html)
+- [Vision & roadmap](https://rokonetindia.com/vision.html)
+- [FAQ](https://rokonetindia.com/faq.html)
+- [Pharma glossary](https://rokonetindia.com/pharma-glossary.html)
+- [Privacy policy](https://rokonetindia.com/privacy.html)
+- [Terms](https://rokonetindia.com/terms.html)
